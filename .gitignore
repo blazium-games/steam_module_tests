@@ -1,0 +1,11 @@
+.godot/
+*.log
+.vs/
+.idea/
+tmp/
+.env
+.env.local
+*.exe
+*.dll
+*.so
+*.dylib
