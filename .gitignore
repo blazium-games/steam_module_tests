@@ -9,3 +9,5 @@ tmp/
 *.dll
 *.so
 *.dylib
+blazium/
+results/
